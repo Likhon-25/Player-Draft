@@ -1,0 +1,202 @@
+[
+  {
+    "playerName": "Shakib Al Hasan",
+    "playerCountry": "Bangladesh",
+    "playerType": "All-rounder",
+    "rating": 91,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Slow left-arm orthodox",
+    "price": "1.5M",
+    "image": "https://p.imgci.com/db/PICTURES/CMS/322600/322612.jpg"
+  },
+  {
+    "playerName": "Virat Kohli",
+    "playerCountry": "India",
+    "playerType": "Batsman",
+    "rating": 92,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm medium",
+    "price": "2.0M",
+    "image": "https://p.imgci.com/db/PICTURES/CMS/316600/316605.jpg"
+  },
+  {
+    "playerName": "Jasprit Bumrah",
+    "playerCountry": "India",
+    "playerType": "Bowler",
+    "rating": 94,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm fast",
+    "price": "2.2M",
+    "image": "https://p.imgci.com/db/PICTURES/CMS/319900/319939.jpg"
+  },
+  {
+    "playerName": "Babar Azam",
+    "playerCountry": "Pakistan",
+    "playerType": "Batsman",
+    "rating": 90,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": "1.7M",
+    "image": "https://p.imgci.com/db/PICTURES/CMS/320400/320448.jpg"
+  },
+  {
+    "playerName": "Rashid Khan",
+    "playerCountry": "Afghanistan",
+    "playerType": "Bowler",
+    "rating": 93,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm legbreak",
+    "price": "1.8M",
+    "image": "https://p.imgci.com/db/PICTURES/CMS/319000/319044.jpg"
+  },
+  {
+    "playerName": "Joe Root",
+    "playerCountry": "England",
+    "playerType": "Batsman",
+    "rating": 91,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": "1.6M",
+    "image": "https://p.imgci.com/db/PICTURES/CMS/316500/316538.jpg"
+  },
+  {
+    "playerName": "Pat Cummins",
+    "playerCountry": "Australia",
+    "playerType": "Bowler",
+    "rating": 93,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm fast",
+    "price": "2.1M",
+    "image": "https://p.imgci.com/db/PICTURES/CMS/316400/316494.jpg"
+  },
+  {
+    "playerName": "Travis Head",
+    "playerCountry": "Australia",
+    "playerType": "Batsman",
+    "rating": 89,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": "1.5M",
+    "image": "https://p.imgci.com/db/PICTURES/CMS/316500/316515.jpg"
+  },
+  {
+    "playerName": "Kane Williamson",
+    "playerCountry": "New Zealand",
+    "playerType": "Batsman",
+    "rating": 88,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": "1.4M",
+    "image": "https://p.imgci.com/db/PICTURES/CMS/316500/316584.jpg"
+  },
+  {
+    "playerName": "Heinrich Klaasen",
+    "playerCountry": "South Africa",
+    "playerType": "Wicketkeeper Batsman",
+    "rating": 87,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "N/A",
+    "price": "1.3M",
+    "image": "https://p.imgci.com/db/PICTURES/CMS/320100/320100.jpg"
+  },
+  {
+    "playerName": "Ravindra Jadeja",
+    "playerCountry": "India",
+    "playerType": "All-rounder",
+    "rating": 92,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Slow left-arm orthodox",
+    "price": "1.9M",
+    "image": "https://p.imgci.com/db/PICTURES/CMS/316600/316607.jpg"
+  },
+  {
+    "playerName": "Shaheen Afridi",
+    "playerCountry": "Pakistan",
+    "playerType": "Bowler",
+    "rating": 89,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Left-arm fast",
+    "price": "1.7M",
+    "image": "https://p.imgci.com/db/PICTURES/CMS/320400/320443.jpg"
+  },
+  {
+    "playerName": "Mitchell Santner",
+    "playerCountry": "New Zealand",
+    "playerType": "All-rounder",
+    "rating": 84,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Slow left-arm orthodox",
+    "price": "1.1M",
+    "image": "https://p.imgci.com/db/PICTURES/CMS/316500/316588.jpg"
+  },
+  {
+    "playerName": "Quinton de Kock",
+    "playerCountry": "South Africa",
+    "playerType": "Wicketkeeper Batsman",
+    "rating": 86,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "N/A",
+    "price": "1.2M",
+    "image": "https://p.imgci.com/db/PICTURES/CMS/316500/316518.jpg"
+  },
+  {
+    "playerName": "Daryl Mitchell",
+    "playerCountry": "New Zealand",
+    "playerType": "All-rounder",
+    "rating": 85,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm medium",
+    "price": "1.3M",
+    "image": "https://p.imgci.com/db/PICTURES/CMS/316500/316582.jpg"
+  },
+  {
+    "playerName": "Harry Brook",
+    "playerCountry": "England",
+    "playerType": "Batsman",
+    "rating": 88,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm medium",
+    "price": "1.6M",
+    "image": "https://p.imgci.com/db/PICTURES/CMS/339200/339228.jpg"
+  },
+  {
+    "playerName": "Mehidy Hasan Miraz",
+    "playerCountry": "Bangladesh",
+    "playerType": "All-rounder",
+    "rating": 85,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": "1.0M",
+    "image": "https://p.imgci.com/db/PICTURES/CMS/322600/322601.jpg"
+  },
+  {
+    "playerName": "Marco Jansen",
+    "playerCountry": "South Africa",
+    "playerType": "All-rounder",
+    "rating": 84,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Left-arm fast",
+    "price": "1.1M",
+    "image": "https://p.imgci.com/db/PICTURES/CMS/321100/321124.jpg"
+  },
+  {
+    "playerName": "Sikandar Raza",
+    "playerCountry": "Zimbabwe",
+    "playerType": "All-rounder",
+    "rating": 86,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": "900K",
+    "image": "https://p.imgci.com/db/PICTURES/CMS/320000/320054.jpg"
+  },
+  {
+    "playerName": "Abhishek Sharma",
+    "playerCountry": "India",
+    "playerType": "Batsman",
+    "rating": 82,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Slow left-arm orthodox",
+    "price": "850K",
+    "image": "https://p.imgci.com/db/PICTURES/CMS/378400/378426.jpg"
+  }
+]
